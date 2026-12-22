@@ -18,15 +18,6 @@
   </picture>
 </p>
 
-### Featured Projects
-
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| [My-Simple-RPC](https://github.com/fnfyu/rpc-framework) | Java 17 · Netty · Zookeeper · Kryo | 分布式 RPC 框架，支持自定义二进制协议、Spring 注解注入、连接池与容错重试 |
-| [fnfyu/rag](https://github.com/fnfyu/rag) | FastAPI · Ollama · ChromaDB · PostgreSQL · Vue 3 | 本地优先的 RAG 智能问答助手，支持流式输出与行级来源引用 |
-| [cs408-review](https://github.com/fnfyu/cs408-review) | React · TypeScript · Vite | 计算机 408 复习刷题与知识点整理 Web 应用 |
-| `fnfyu-music` / [Mineradio](https://github.com/fnfyu/Mineradio) | Electron · Three.js · WebGL | 桌面音乐播放器定制版，集成 WebGL 粒子可视化与 CanvasTexture 歌词渲染 |
-
 ### GitHub Stats
 
 <p align="center">
