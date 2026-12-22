@@ -1,11 +1,29 @@
 ### Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=java,spring,py,fastapi,pytorch,vue,ts,nodejs,mysql,postgres,redis,docker,linux,git,cpp,cs&perline=8)](https://skillicons.dev)
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,py,fastapi,pytorch,vue,ts,nodejs,mysql,postgres,redis,docker,linux,git,cpp,cs&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,py,fastapi,pytorch,vue,ts,nodejs,mysql,postgres,redis,docker,linux,git,cpp,cs&perline=8&theme=light" />
+    <img alt="My Skills" src="https://skillicons.dev/icons?i=java,spring,py,fastapi,pytorch,vue,ts,nodejs,mysql,postgres,redis,docker,linux,git,cpp,cs&perline=8&theme=light" />
+  </picture>
+</p>
 
 ### GitHub Stats
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fnfyu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fnfyu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fnfyu&show_icons=true&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=fnfyu&show_icons=true&theme=default&hide_border=true" />
+    <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=fnfyu&show_icons=true&theme=default&hide_border=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=fnfyu&layout=compact&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=fnfyu&layout=compact&theme=default&hide_border=true" />
+    <img height="170" alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fnfyu&layout=compact&theme=default&hide_border=true" />
+  </picture>
 </p>
 
-### Activity Graph
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=fnfyu&theme=tokyo-night&hide_border=true)](https://github.com/fnfyu)
+### 3D Contribution Calendar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img alt="3D Contribution Calendar" src="./profile-3d-contrib/profile-green-animate.svg" />
+</picture>
