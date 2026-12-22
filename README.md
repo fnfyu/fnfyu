@@ -1,13 +1,3 @@
-<div align="center">
-
-# Hi, I'm fnfyu
-
-**Software Engineering · Java Backend · Full-Stack · AI Engineering**
-
-</div>
-
----
-
 ### Tech Stack
 
 <p align="center">
